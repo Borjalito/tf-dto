@@ -1,0 +1,22 @@
+# Build artifacts
+bin/
+build/
+*.o
+*.out
+*.exe
+
+# Generated large datasets (keep small sample fixtures like data/sample_tiny.dat)
+data/*.bin
+data/large_*.dat
+data/out_*.dat
+
+# Profiler outputs
+*.nsys-rep
+*.ncu-rep
+*.sqlite
+*.qdrep
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db

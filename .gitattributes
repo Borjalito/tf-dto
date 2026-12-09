@@ -1,0 +1,9 @@
+# Mantieni i tracciati COBOL binari/LF esatti (64 byte/record, mai CRLF)
+*.dat binary
+
+# Mantieni LF su Makefile e sorgenti C/CUDA per compatibilita Linux/Colab
+Makefile text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+*.cu text eol=lf
+*.sh text eol=lf
